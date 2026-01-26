@@ -220,5 +220,5 @@ Mobile app (React Native / Flutter)
 
 🏁 Conclusion
 
-MessMate is not just a food app —
+VaProN is not just a food app —
 it’s a subscription ecosystem connecting customers, mess owners, delivery staff, and admins in one seamless platform.
